@@ -13,7 +13,26 @@ Example of a possible User Index:
 
 | USER |
 | --- |
-| { 	"_id": ObjectId, 	"name": String, 	"email": String, 	"templates": [ 		"type": String, 		"question": String, 		"option_count": Int, 		"options": [ 			"option": String, 			"correct": Boolean 		] 		 	] } |
+```json
+{
+	"_id": ObjectId,
+	"name": String,
+	"email": String,
+	"templates": [ 
+		{
+			"type": String,
+			"question": String,
+			"option_count": Int,
+			"options": [ 
+				{
+					"option": String,
+					"correct": Boolean
+				}	
+			]
+		}
+	]
+}
+```
 
 [NoSQL Reference 2](https://medium.com/tech-tajawal/nosql-modeling-database-structuring-part-ii-4c364c4bc17a) 
 

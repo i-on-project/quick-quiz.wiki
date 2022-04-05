@@ -5,7 +5,7 @@
 
 [Elasticsearch Documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping.html)
 
-![...](https://github.com/i-on-project/quick-quiz/blob/main/Docs/Elastic.jpg)
+![...](https://github.com/i-on-project/quick-quiz/blob/main/docs/Elastic.jpg)
 
 [NoSQL Reference 1](https://medium.com/tech-tajawal/learning-mongodb-sql-vs-nosql-structure-part-1-bae411cce546)
 
